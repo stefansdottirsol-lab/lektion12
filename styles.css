@@ -1,0 +1,13 @@
+body {
+    background-color: black;
+    color:white;
+}
+.Huvud {
+    text-align: center;
+}
+h1 {
+    font-family: "Sofia", sans-serif;
+}
+.Bild1 {
+    width: 50%;
+}
